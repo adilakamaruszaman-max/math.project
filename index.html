@@ -1,0 +1,637 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harumanis Mango Bio-Calculus Simulator</title>
+    
+    <!-- Tailwind CSS for modern responsive layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Chart.js for beautiful interactive charting -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Font Awesome for clean, professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- MathJax for rendering gorgeous, readable LaTeX formulas -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <!-- Google Fonts for sleek readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-emerald-50/30 text-slate-800 min-h-screen flex flex-col selection:bg-emerald-600 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white/80 backdrop-blur-md border-b border-emerald-100 sticky top-0 z-50 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-emerald-600 text-white p-2.5 rounded-xl shadow-md shadow-emerald-200">
+                    <i class="fa-solid fa-calculator text-lg"></i>
+                </div>
+                <div>
+                    <span class="text-[10px] font-bold text-emerald-600 uppercase tracking-wider block">Agro-Product Technology Module</span>
+                    <h1 class="text-base sm:text-lg font-bold text-slate-950 heading-font leading-none">Bio-Calculus Applied Simulator</h1>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="hidden md:inline-flex items-center gap-1.5 text-xs bg-emerald-50 text-emerald-700 border border-emerald-100 px-3 py-1.5 rounded-full font-medium">
+                    <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-ping"></span>
+                    Interactive Sandbox
+                </span>
+                <span class="text-xs text-slate-400 font-medium">Malaysia Academic Edition</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col gap-8">
+        
+        <!-- Interactive Welcome & Scenario Context -->
+        <div class="bg-gradient-to-r from-emerald-950 via-teal-900 to-slate-900 rounded-3xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] pointer-events-none"></div>
+            <div class="relative z-10 max-w-4xl">
+                <div class="flex items-center gap-2 mb-3">
+                    <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Case Study: Perlis Harumanis Mango (Mangifera indica L.)
+                    </span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold heading-font tracking-tight mb-3">
+                    Optimizing Harvest Timelines with the First Derivative $f'(x)$
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                    In modern Agro-Product Technology, predicting fruit mass development is vital for supply chain integration, cold-storage capacity planning, and processing logistics. Using the biological sigmoidal growth curve, we can calculate the **instantaneous rate of fruit growth** on any given day. This rate represents the first derivative, $f'(x)$, providing critical, actionable data for agricultural scheduling in Malaysia.
+                </p>
+            </div>
+        </div>
+
+        <!-- Interactive Workspace Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Side: Mathematical and Bioscience Formulations (5 Cols) -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+                
+                <!-- Bioscience Context & Problem Definition Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col gap-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold text-sm">
+                            <i class="fa-solid fa-leaf"></i>
+                        </span>
+                        <h3 class="text-lg font-bold text-slate-900 heading-font">The Agro-Tech Challenge</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Harumanis mangoes are an elite geographical indication crop unique to Perlis, Malaysia. To maintain premium export quality, fruits must be harvested when they reach mature green status (typically 110 to 120 Days Post-Anthesis). 
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        By mapping fruit growth over time using a standard biological **logistic growth model**, agro-managers can pinpoint the exact day where growth peaks. That peak is the **inflection point**, found mathematically where the second derivative $f''(x) = 0$, representing the maximum value of the first derivative $f'(x)$.
+                    </p>
+                    
+                    <div class="p-3 bg-emerald-50/50 rounded-xl border border-emerald-100 flex items-start gap-2.5">
+                        <i class="fa-solid fa-book-bookmark text-emerald-700 mt-0.5 text-xs"></i>
+                        <div class="text-[11px] text-slate-600 leading-relaxed">
+                            <strong>Realistic Data Sources & Reference Webpages:</strong> Model constructed from post-harvest physiological criteria published on official Malaysian portals, including:
+                            <ul class="list-disc pl-4 mt-1 space-y-0.5">
+                                <li>MARDI MyAgri Portal: <span class="font-semibold text-emerald-800">mardi.gov.my</span></li>
+                                <li>Department of Agriculture Perlis: <span class="font-semibold text-emerald-800">doa.perlis.gov.my</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mathematical Formulas Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col gap-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-lg bg-teal-50 text-teal-700 flex items-center justify-center font-bold text-sm">
+                            <i class="fa-solid fa-square-root-variable"></i>
+                        </span>
+                        <h3 class="text-lg font-bold text-slate-900 heading-font">Mathematical Modeling</h3>
+                    </div>
+
+                    <!-- Logistic Formula f(x) -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mb-1">Cumulative Fruit Weight Function: $f(x)$</span>
+                        <div class="overflow-x-auto py-1 text-center">
+                            $$f(x) = \frac{L}{1 + e^{-k(x - x_0)}}$$
+                        </div>
+                        <p class="text-[10px] text-slate-500 mt-2 leading-relaxed">
+                            This yields the cumulative weight of the mango fruit (grams) on day $x$ post-anthesis.
+                        </p>
+                    </div>
+
+                    <!-- Derivative Formula f'(x) -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mb-1">Instantaneous Growth Rate: $f'(x)$</span>
+                        <div class="overflow-x-auto py-1 text-center">
+                            $$f'(x) = \frac{L \cdot k \cdot e^{-k(x - x_0)}}{(1 + e^{-k(x - x_0)})^2}$$
+                        </div>
+                        <p class="text-[10px] text-slate-500 mt-2 leading-relaxed">
+                            Calculated using the quotient/chain rule of calculus. This is the **daily growth rate** in grams per day ($\text{g/day}$).
+                        </p>
+                    </div>
+
+                    <!-- Variables and Constants parameters list -->
+                    <div class="border-t border-slate-100 pt-3">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2">Parameters Specific to Perlis Harumanis:</span>
+                        <div class="grid grid-cols-3 gap-2 text-center">
+                            <div class="bg-slate-50/50 p-2 rounded-lg border border-slate-100">
+                                <span class="text-[10px] text-slate-500 block">$L$ (Max Weight)</span>
+                                <span class="font-bold text-xs text-slate-900">450 grams</span>
+                            </div>
+                            <div class="bg-slate-50/50 p-2 rounded-lg border border-slate-100">
+                                <span class="text-[10px] text-slate-500 block">$k$ (Growth Rate)</span>
+                                <span class="font-bold text-xs text-slate-900">0.08 / day</span>
+                            </div>
+                            <div class="bg-slate-50/50 p-2 rounded-lg border border-slate-100">
+                                <span class="text-[10px] text-slate-500 block">$x_0$ (Peak Day)</span>
+                                <span class="font-bold text-xs text-slate-900">Day 65</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Interactive Chart Engine (7 Cols) -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                
+                <!-- Main Visualizer Dashboard Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col gap-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Dynamic Sandbox</span>
+                            <h3 class="text-lg font-bold text-slate-900 heading-font">Harumanis Mango Growth Curves</h3>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button id="btnReplay" class="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-2 rounded-xl transition-all shadow-md shadow-emerald-200">
+                                <i class="fa-solid fa-play"></i> Replay Growth
+                            </button>
+                            <button id="btnReset" class="flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-xl transition-all border border-slate-200">
+                                <i class="fa-solid fa-undo"></i> Reset
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Chart Container -->
+                    <div class="relative w-full h-[320px] sm:h-[380px]">
+                        <canvas id="harumanisChart" class="w-full h-full cursor-crosshair"></canvas>
+                        
+                        <!-- Touch / Interaction Assist Note Overlay -->
+                        <div class="absolute bottom-3 right-3 bg-slate-900/95 text-white text-[10px] sm:text-xs px-3 py-1.5 rounded-lg shadow-lg flex items-center gap-2 pointer-events-none border border-slate-800">
+                            <i class="fa-solid fa-circle-nodes text-emerald-400 animate-pulse"></i>
+                            <span>Tap/Click on any day inside the graph grid!</span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive day slider selector -->
+                    <div class="p-4 bg-emerald-50/50 rounded-xl border border-emerald-100 flex flex-col gap-3">
+                        <div class="flex justify-between items-center">
+                            <label for="daySlider" class="text-xs sm:text-sm font-semibold text-emerald-950 flex items-center gap-2">
+                                <i class="fa-regular fa-calendar-check text-emerald-600"></i>
+                                Select Days Post-Anthesis (DPA):
+                            </label>
+                            <span id="sliderValue" class="bg-emerald-600 text-white font-bold px-2.5 py-1 rounded-lg text-xs">Day 65</span>
+                        </div>
+                        <input id="daySlider" type="range" min="0" max="120" value="65" 
+                               class="w-full h-2 bg-emerald-200 rounded-lg appearance-none cursor-pointer accent-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                    </div>
+                </div>
+
+                <!-- Live Calculation and Layman Interpretation Module -->
+                <div class="bg-slate-900 rounded-2xl p-6 text-white shadow-xl relative overflow-hidden border border-slate-800">
+                    <div class="absolute -right-16 -bottom-16 w-36 h-36 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                    
+                    <div class="flex items-center gap-2 text-emerald-400 font-semibold text-xs uppercase tracking-wider mb-4">
+                        <span class="w-2.5 h-2.5 bg-emerald-400 rounded-full animate-ping"></span>
+                        <span>Derivative Engine Live Outputs</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                        
+                        <!-- Numerical Calculations Section -->
+                        <div class="space-y-4 border-b md:border-b-0 md:border-r border-slate-800 pb-4 md:pb-0 md:pr-6">
+                            <div>
+                                <span class="text-[10px] text-slate-400 block uppercase tracking-wider">Evaluation Point ($x$)</span>
+                                <div id="displayDay" class="text-xl sm:text-2xl font-extrabold text-slate-100">Day 65 Post-Anthesis</div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <span class="text-[10px] text-slate-400 block uppercase tracking-wider flex items-center gap-1.5">
+                                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
+                                        Weight $f(x)$
+                                    </span>
+                                    <div id="displayWeight" class="text-lg sm:text-xl font-bold text-blue-400">225.0 grams</div>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] text-slate-400 block uppercase tracking-wider flex items-center gap-1.5">
+                                        <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
+                                        Growth Rate $f'(x)$
+                                    </span>
+                                    <div id="displayDerivative" class="text-lg sm:text-xl font-bold text-emerald-400">9.00 g/day</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Layman Translation Section -->
+                        <div class="flex flex-col gap-2">
+                            <span class="text-[10px] text-amber-400 font-bold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                Layman & Agro-Industry Interpretation:
+                            </span>
+                            <p id="laymanExplanation" class="text-xs sm:text-sm text-slate-300 leading-relaxed italic">
+                                "At this stage of mango maturation..."
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bioscience Application Details in Agro-industry -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col gap-6">
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 heading-font flex items-center gap-2">
+                <i class="fa-solid fa-industry text-emerald-600"></i>
+                Industrial Importance of $f'(x)$ in Malaysian Food Systems
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex flex-col gap-2">
+                    <span class="text-emerald-800 font-bold text-xs sm:text-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-scale-balanced"></i> Optimal Harvest Window
+                    </span>
+                    <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed">
+                        When the growth rate $f'(x)$ approaches 0 (around Days 110-120), the mango reaches physiological maturity. This maximizes solid content (sweetness) and allows processors to batch transport crops efficiently.
+                    </p>
+                </div>
+
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex flex-col gap-2">
+                    <span class="text-emerald-800 font-bold text-xs sm:text-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-droplet"></i> Irrigation Schedule Adjustments
+                    </span>
+                    <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed">
+                        The peak rate of change ($f'(x) \approx 9.0$ g/day on Day 65) indicates maximum fruit expansion. High-precision irrigation and nutrients are concentrated here to prevent rind splitting during rapid expansion.
+                    </p>
+                </div>
+
+                <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 flex flex-col gap-2">
+                    <span class="text-emerald-800 font-bold text-xs sm:text-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-truck-fast"></i> Factory Throughput Modeling
+                    </span>
+                    <p class="text-[11px] sm:text-xs text-slate-600 leading-relaxed">
+                        By inputting regional flowering dates into this logistic simulator, food processing factories (e.g., puree and fruit juice lines in Malaysia) can program labor and machinery capacities to match peak ripening waves.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer of the page -->
+    <footer class="bg-slate-950 text-slate-500 py-8 border-t border-slate-900 text-xs mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2 text-slate-400">
+                <i class="fa-solid fa-graduation-cap text-emerald-500"></i>
+                <span>Agro Product Technology Undergraduate Tool (SFP Academic Sandbox)</span>
+            </div>
+            <div>
+                <span>Designed & built for high-fidelity interactive simulation. Powered by Chart.js.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Operations for the Simulator -->
+    <script>
+        // --- CONSTANTS & BIOLOGICAL MODEL PARAMETERS (Perlis Harumanis Case Study) ---
+        const L = 450;      // Maximum carrying weight capacity of Harumanis in grams
+        const k = 0.08;     // Growth rate constant (steepness index)
+        const x0 = 65;      // Inflection point (Day of peak maturation velocity)
+
+        // Generating Dataset Points (Days 0 to 120 Post-Anthesis)
+        const labels = [];
+        const f_x_data = [];        // Fruit Mass
+        const f_prime_x_data = [];  // Daily growth rate (Derivative)
+
+        function calculateFx(x) {
+            return L / (1 + Math.exp(-k * (x - x0)));
+        }
+
+        function calculateFPrimeX(x) {
+            const expVal = Math.exp(-k * (x - x0));
+            return (L * k * expVal) / Math.pow(1 + expVal, 2);
+        }
+
+        // Populating our dataset arrays
+        for (let x = 0; x <= 120; x++) {
+            labels.push(x);
+            f_x_data.push(calculateFx(x));
+            f_prime_x_data.push(calculateFPrimeX(x));
+        }
+
+        // Layman contextual explanation generator depending on growth stage selection
+        function getAgroExplanation(day, fx, fPrimeX) {
+            if (day < 35) {
+                return `During the early post-anthesis stage (Day ${day}), growth rate is very low (~${fPrimeX.toFixed(2)} g/day). The fruitlet is in active cellular division. Standard agro-practice calls for systematic fungicide cover to protect young skin against anthracnose infections.`;
+            } else if (day >= 35 && day < 55) {
+                return `By Day ${day}, the mango has entered the rapid cell expansion phase. The growth rate is ramping up significantly to ${fPrimeX.toFixed(2)} g/day. Ensure correct nitrogen fertilization to support early pulp accumulation.`;
+            } else if (day >= 55 && day <= 75) {
+                const diffFromPeak = Math.abs(day - 65);
+                let extraText = "";
+                if (diffFromPeak <= 3) {
+                    extraText = " This is the biological inflection point: the fruit is gaining weight at its absolute peak rate! Proper potassium enrichment is critical right now.";
+                }
+                return `Peak growth phase! On Day ${day}, the fruit is gaining weight at a massive rate of ${fPrimeX.toFixed(2)} grams per day.${extraText} Total fruit mass reaches ${fx.toFixed(1)}g.`;
+            } else if (day > 75 && day < 100) {
+                return `At Day ${day}, the growth rate has tapered off to ${fPrimeX.toFixed(2)} g/day. Although weight expansion is slowing, starch accumulation inside the mesocarp is accelerating. Fruits are wrapped in double-layered paper on Perlis plantations to prevent fruit fly infestations.`;
+            } else if (day >= 100 && day < 112) {
+                return `At Day ${day}, growth is slow (${fPrimeX.toFixed(2)} g/day). The mango is preparing for structural maturity. Agro-managers monitor fruit shape, shoulder development, and skin texture to predict harvest schedules.`;
+            } else {
+                return `Physiological maturity achieved (Day ${day})! Growth is near zero (${fPrimeX.toFixed(2)} g/day) with total weight sitting around ${fx.toFixed(0)}g. It is now time for selective manual harvesting. Sugars ($^{\\circ}\\text{Brix}$ levels) are at peak potential. Excellent shelf life if immediately shipped to packaging lines.`;
+            }
+        }
+
+        // --- CHART JS IMPLEMENTATION ---
+        let chartInstance = null;
+        let selectedDay = 65; // Start showing calculation values at inflection point
+
+        const ctx = document.getElementById('harumanisChart').getContext('2d');
+
+        // Logic to update live variables, text displays, slider positions, and force a redraw
+        function updateSimulationPoint(xVal) {
+            selectedDay = Math.min(Math.max(0, Math.round(xVal)), 120);
+            
+            const fx = calculateFx(selectedDay);
+            const fPrimeX = calculateFPrimeX(selectedDay);
+
+            // Update UI displays
+            document.getElementById('daySlider').value = selectedDay;
+            document.getElementById('sliderValue').textContent = `Day ${selectedDay}`;
+            document.getElementById('displayDay').textContent = `Day ${selectedDay} Post-Anthesis`;
+            document.getElementById('displayWeight').textContent = `${fx.toFixed(1)} grams`;
+            document.getElementById('displayDerivative').textContent = `${fPrimeX.toFixed(2)} g/day`;
+            document.getElementById('laymanExplanation').textContent = `"${getAgroExplanation(selectedDay, fx, fPrimeX)}"`;
+
+            // Inform MathJax to re-render inline latex if necessary
+            if (window.MathJax && window.MathJax.typeset) {
+                window.MathJax.typeset();
+            }
+
+            // Force update and visual redraw on Chart.js canvas
+            if (chartInstance) {
+                chartInstance.update();
+            }
+        }
+
+        // Main Chart Initialization
+        function initChart() {
+            chartInstance = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        {
+                            label: 'Fruit Weight f(x) (g)',
+                            data: f_x_data,
+                            borderColor: '#2563eb', // Indigo Blue
+                            borderWidth: 3,
+                            pointRadius: 0,
+                            pointHoverRadius: 6,
+                            fill: false,
+                            yAxisID: 'y'
+                        },
+                        {
+                            label: "Daily Growth Rate f'(x) (g/day)",
+                            data: f_prime_x_data,
+                            borderColor: '#059669', // Emerald Green
+                            borderWidth: 3,
+                            borderDash: [6, 4],
+                            pointRadius: 0,
+                            pointHoverRadius: 6,
+                            fill: false,
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false,
+                    },
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            labels: {
+                                font: {
+                                    family: "'Plus Jakarta Sans', sans-serif",
+                                    weight: 'bold',
+                                    size: 11
+                                },
+                                usePointStyle: true
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.dataset.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed.y !== null) {
+                                        label += context.parsed.y.toFixed(1);
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: 'Days Post-Anthesis (DPA)',
+                                color: '#475569',
+                                font: {
+                                    family: "'Plus Jakarta Sans', sans-serif",
+                                    weight: 'bold',
+                                    size: 11
+                                }
+                            },
+                            grid: {
+                                color: '#f1f5f9'
+                            }
+                        },
+                        y: {
+                            type: 'linear',
+                            display: true,
+                            position: 'left',
+                            title: {
+                                display: true,
+                                text: 'Cumulative Weight f(x) (grams)',
+                                color: '#2563eb',
+                                font: {
+                                    family: "'Plus Jakarta Sans', sans-serif",
+                                    weight: 'bold',
+                                    size: 11
+                                }
+                            },
+                            min: 0,
+                            max: 500,
+                            grid: {
+                                color: '#e2e8f0'
+                            }
+                        },
+                        y1: {
+                            type: 'linear',
+                            display: true,
+                            position: 'right',
+                            title: {
+                                display: true,
+                                text: "Instantaneous Growth Rate f'(x) (g/day)",
+                                color: '#059669',
+                                font: {
+                                    family: "'Plus Jakarta Sans', sans-serif",
+                                    weight: 'bold',
+                                    size: 11
+                                }
+                            },
+                            min: 0,
+                            max: 12,
+                            grid: {
+                                drawOnChartArea: false // hides gridlines to prevent layout clutter
+                            }
+                        }
+                    },
+                    onClick: (event) => {
+                        const activePoints = chartInstance.getElementsAtEventForMode(event, 'index', { intersect: false }, true);
+                        if (activePoints.length > 0) {
+                            const index = activePoints[0].index;
+                            updateSimulationPoint(index);
+                        }
+                    },
+                    // Draw continuous overlay highlight vertical tracking line and intercept markers
+                    plugins: [{
+                        id: 'indicatorTracker',
+                        afterDraw: (chart) => {
+                            if (selectedDay !== null) {
+                                const xAxis = chart.scales.x;
+                                const yAxis = chart.scales.y;
+                                const y1Axis = chart.scales.y1;
+                                
+                                const xPixel = xAxis.getPixelForValue(selectedDay);
+                                
+                                const ctx = chart.ctx;
+                                ctx.save();
+                                
+                                // Draw vertical tracking indicator
+                                ctx.beginPath();
+                                ctx.setLineDash([4, 4]);
+                                ctx.moveTo(xPixel, yAxis.top);
+                                ctx.lineTo(xPixel, yAxis.bottom);
+                                ctx.strokeStyle = '#94a3b8';
+                                ctx.lineWidth = 1.5;
+                                ctx.stroke();
+                                
+                                // Compute exact coordinates
+                                const yVal = calculateFx(selectedDay);
+                                const yValPrime = calculateFPrimeX(selectedDay);
+                                
+                                const yPixel = yAxis.getPixelForValue(yVal);
+                                const y1Pixel = y1Axis.getPixelForValue(yValPrime);
+                                
+                                // Draw circle for accumulated weight f(x)
+                                ctx.beginPath();
+                                ctx.arc(xPixel, yPixel, 6.5, 0, 2 * Math.PI);
+                                ctx.fillStyle = '#2563eb';
+                                ctx.strokeStyle = '#ffffff';
+                                ctx.lineWidth = 2;
+                                ctx.fill();
+                                ctx.stroke();
+                                
+                                // Draw circle for growth rate derivative f'(x)
+                                ctx.beginPath();
+                                ctx.arc(xPixel, y1Pixel, 6.5, 0, 2 * Math.PI);
+                                ctx.fillStyle = '#059669';
+                                ctx.strokeStyle = '#ffffff';
+                                ctx.lineWidth = 2;
+                                ctx.fill();
+                                ctx.stroke();
+                                
+                                ctx.restore();
+                            }
+                        }
+                    }]
+                }
+            });
+        }
+
+        // --- ANIMATIONS & PLAYBACK LOGIC ---
+        let animationInterval = null;
+
+        function runGrowthReplay() {
+            clearInterval(animationInterval);
+            let currentDay = 0;
+            
+            animationInterval = setInterval(() => {
+                if (currentDay > 120) {
+                    clearInterval(animationInterval);
+                } else {
+                    updateSimulationPoint(currentDay);
+                    currentDay++;
+                }
+            }, 35); // updates smoothly day by day
+        }
+
+        // --- WINDOW EVENTS & INTERACTIVITY ---
+        document.getElementById('daySlider').addEventListener('input', (e) => {
+            clearInterval(animationInterval); // Stop automatic animation playback upon manual interact
+            updateSimulationPoint(parseInt(e.target.value));
+        });
+
+        document.getElementById('btnReplay').addEventListener('click', () => {
+            runGrowthReplay();
+        });
+
+        document.getElementById('btnReset').addEventListener('click', () => {
+            clearInterval(animationInterval);
+            updateSimulationPoint(65); // defaults back to inflection point (Day 65)
+        });
+
+        window.onload = function() {
+            initChart();
+            updateSimulationPoint(65); // trigger default initial states on render
+        };
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
